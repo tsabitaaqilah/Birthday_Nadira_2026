@@ -11,7 +11,7 @@ Features:
 4. Personal Letter: A heartfelt letter page with smooth page transitions and progress indicator.
 Reply & WhatsApp Integration: Lets the reader write a message, save/clear it in localStorage, or send it directly via WhatsApp (wa.me).
 
-5. Finale & Closing Video: A closing page with a video clip (assets/video-penutup.mp4) that automatically pauses background music while playing and resumes it when finished.
+5. Finale & Closing Video: A closing page with a video clip that automatically pauses background music while playing and resumes it when finished.
 
 Project Structure:
 
