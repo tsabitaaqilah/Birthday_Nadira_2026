@@ -6,7 +6,7 @@ Features:
 
 2. Interactive Cake & Gentle Fan: A tiered birthday cake with berries and a candle flame that reacts when you turn on the desk fan, revealing a birthday wish and confetti.
 
-3. Memory Gallery: Three photo cards (01 · silly little us, 02 · a lovely day, 03 · close to you) that open a modal story when clicked or activated via keyboard.
+3. Memory Gallery: Three photo cards that open a modal story when clicked or activated via keyboard.
 
 4. Personal Letter: A heartfelt letter page with smooth page transitions and progress indicator.
 Reply & WhatsApp Integration: Lets the reader write a message, save/clear it in localStorage, or send it directly via WhatsApp (wa.me).
