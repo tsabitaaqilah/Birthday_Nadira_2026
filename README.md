@@ -1,6 +1,7 @@
 A warm, interactive birthday web surprise built with vanilla HTML, CSS, and JavaScript. It features an envelope welcome screen, background music playback, an interactive cake-and-fan wish section, a memory photo gallery with stories, a personal letter, a message/WhatsApp reply box, and a closing video finale.
 
 Features:
+
 Welcome Envelope Gate (#welcomeGate): An opening screen that unlocks the surprise and starts the background music upon clicking the open button.
 Interactive Cake & Gentle Fan: A tiered birthday cake with berries and a candle flame that reacts when you turn on the desk fan, revealing a birthday wish and confetti.
 Memory Gallery: Three photo cards (01 · silly little us, 02 · a lovely day, 03 · close to you) that open a modal story when clicked or activated via keyboard.
