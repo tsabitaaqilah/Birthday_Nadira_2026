@@ -2,12 +2,16 @@ A warm, interactive birthday web surprise built with vanilla HTML, CSS, and Java
 
 Features:
 
-Welcome Envelope Gate (#welcomeGate): An opening screen that unlocks the surprise and starts the background music upon clicking the open button.
-Interactive Cake & Gentle Fan: A tiered birthday cake with berries and a candle flame that reacts when you turn on the desk fan, revealing a birthday wish and confetti.
-Memory Gallery: Three photo cards (01 · silly little us, 02 · a lovely day, 03 · close to you) that open a modal story when clicked or activated via keyboard.
-Personal Letter: A heartfelt letter page with smooth page transitions and progress indicator.
+1. Welcome Envelope Gate (#welcomeGate): An opening screen that unlocks the surprise and starts the background music upon clicking the open button.
+
+2. Interactive Cake & Gentle Fan: A tiered birthday cake with berries and a candle flame that reacts when you turn on the desk fan, revealing a birthday wish and confetti.
+
+3. Memory Gallery: Three photo cards (01 · silly little us, 02 · a lovely day, 03 · close to you) that open a modal story when clicked or activated via keyboard.
+
+4. Personal Letter: A heartfelt letter page with smooth page transitions and progress indicator.
 Reply & WhatsApp Integration: Lets the reader write a message, save/clear it in localStorage, or send it directly via WhatsApp (wa.me).
-Finale & Closing Video: A closing page with a video clip (assets/video-penutup.mp4) that automatically pauses background music while playing and resumes it when finished.
+
+5. Finale & Closing Video: A closing page with a video clip (assets/video-penutup.mp4) that automatically pauses background music while playing and resumes it when finished.
 
 Project Structure:
 
